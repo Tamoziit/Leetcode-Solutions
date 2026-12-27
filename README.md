@@ -6,17 +6,17 @@ Some Random Leetcoding
 
 | Category | Directory | Count |
 | :--- | :--- | :---: |
-| **Easy** | [`Leetcode-Easy`](Leetcode-Easy) | 50 |
+| **Easy** | [`Leetcode-Easy`](Leetcode-Easy) | 51 |
 | **Medium** | [`Leetcode-Medium`](Leetcode-Medium) | 88 |
 | **Hard** | [`Leetcode-Hard`](Leetcode-Hard) | 20 |
 | **Quest** | [`Leetcode_Quest`](Leetcode_Quest) | 10 |
-| **Total** | — | **168** |
+| **Total** | — | **169** |
 
 ## Monthly Breakdown
 
 | Year | Month | Easy | Medium | Hard | Quest | Total |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| 2026 | [December](#december-2026) | 4 | 4 | 1 | 0 | **9** |
+| 2026 | [December](#december-2026) | 5 | 4 | 1 | 0 | **10** |
 | 2026 | [November](#november-2026) | 5 | 9 | 0 | 0 | **14** |
 | 2026 | [October](#october-2026) | 3 | 4 | 0 | 0 | **7** |
 | 2026 | [September](#september-2026) | 6 | 10 | 0 | 0 | **16** |
@@ -37,10 +37,11 @@ Some Random Leetcoding
 
 ### December 2026
 
-**Total: 9** — Easy: 4 · Medium: 4 · Hard: 1 · Quest: 0
+**Total: 10** — Easy: 5 · Medium: 4 · Hard: 1 · Quest: 0
 
 | Date | LC # | Problem | Category | Solution |
 | :--- | :---: | :--- | :--- | :--- |
+| 27-12-26 | 3842 | Traffic Signal Color | Easy | [`TrafficSignalColor.java`](Leetcode-Easy/TrafficSignalColor.java) |
 | 26-12-26 | 3842 | Toggle Light Bulbs | Easy | [`ToggleLightBulbs.java`](Leetcode-Easy/ToggleLightBulbs.java) |
 | 24-12-26 | 319 | Bulb Switcher | Medium | [`BulbSwitcher.java`](Leetcode-Medium/BulbSwitcher.java) |
 | 23-12-26 | 2262 | Total Appeal of a String | Hard | [`AppealSumOfAString.java`](Leetcode-Hard/AppealSumOfAString.java) |

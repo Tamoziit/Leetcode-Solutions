@@ -6,17 +6,17 @@ Some Random Leetcoding
 
 | Category | Directory | Count |
 | :--- | :--- | :---: |
-| **Easy** | [`Leetcode-Easy`](Leetcode-Easy) | 51 |
+| **Easy** | [`Leetcode-Easy`](Leetcode-Easy) | 52 |
 | **Medium** | [`Leetcode-Medium`](Leetcode-Medium) | 89 |
 | **Hard** | [`Leetcode-Hard`](Leetcode-Hard) | 20 |
 | **Quest** | [`Leetcode_Quest`](Leetcode_Quest) | 10 |
-| **Total** | — | **170** |
+| **Total** | — | **171** |
 
 ## Monthly Breakdown
 
 | Year | Month | Easy | Medium | Hard | Quest | Total |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| 2026 | [December](#december-2026) | 5 | 5 | 1 | 0 | **11** |
+| 2026 | [December](#december-2026) | 6 | 5 | 1 | 0 | **12** |
 | 2026 | [November](#november-2026) | 5 | 9 | 0 | 0 | **14** |
 | 2026 | [October](#october-2026) | 3 | 4 | 0 | 0 | **7** |
 | 2026 | [September](#september-2026) | 6 | 10 | 0 | 0 | **16** |
@@ -31,16 +31,17 @@ Some Random Leetcoding
 
 ---
 
-## 2026 (145 Problems)
+## 2026 (146 Problems)
 
-> **Easy:** 46 | **Medium:** 78 | **Hard:** 18 | **Quest:** 3
+> **Easy:** 47 | **Medium:** 78 | **Hard:** 18 | **Quest:** 3
 
 ### December 2026
 
-**Total: 11** — Easy: 5 · Medium: 5 · Hard: 1 · Quest: 0
+**Total: 12** — Easy: 6 · Medium: 5 · Hard: 1 · Quest: 0
 
 | Date | LC # | Problem | Category | Solution |
 | :--- | :---: | :--- | :--- | :--- |
+| 30-12-26 | 2053 | Kth Distinct String in an Array | [`KthDistinctString.java`](Leetcode-Easy/KthDistinctString.java) |
 | 28-12-26 | 3964 | Minimum Lights to Illuminate a Road | Medium | [`MinLightsToIlluminateARoad.java`](Leetcode-Medium/MinLightsToIlluminateARoad.java) |
 | 27-12-26 | 3842 | Traffic Signal Color | Easy | [`TrafficSignalColor.java`](Leetcode-Easy/TrafficSignalColor.java) |
 | 26-12-26 | 3842 | Toggle Light Bulbs | Easy | [`ToggleLightBulbs.java`](Leetcode-Easy/ToggleLightBulbs.java) |

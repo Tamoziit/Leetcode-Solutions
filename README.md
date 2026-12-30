@@ -41,7 +41,7 @@ Some Random Leetcoding
 
 | Date | LC # | Problem | Category | Solution |
 | :--- | :---: | :--- | :--- | :--- |
-| 30-12-26 | 2053 | Kth Distinct String in an Array | [`KthDistinctString.java`](Leetcode-Easy/KthDistinctString.java) |
+| 30-12-26 | 2053 | Kth Distinct String in an Array | Easy | [`KthDistinctString.java`](Leetcode-Easy/KthDistinctString.java) |
 | 28-12-26 | 3964 | Minimum Lights to Illuminate a Road | Medium | [`MinLightsToIlluminateARoad.java`](Leetcode-Medium/MinLightsToIlluminateARoad.java) |
 | 27-12-26 | 3842 | Traffic Signal Color | Easy | [`TrafficSignalColor.java`](Leetcode-Easy/TrafficSignalColor.java) |
 | 26-12-26 | 3842 | Toggle Light Bulbs | Easy | [`ToggleLightBulbs.java`](Leetcode-Easy/ToggleLightBulbs.java) |
